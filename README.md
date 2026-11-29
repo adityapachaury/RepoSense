@@ -1,4 +1,4 @@
-# DevPilot
+# RepoSense
 
 AI-powered GitHub repository analysis assistant.
 
